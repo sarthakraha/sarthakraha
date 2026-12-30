@@ -53,8 +53,8 @@ A FastAPI-based application for bulk certificate generation, PDF creation and jo
 ## 🤝 Connect With Me
 
 - GitHub: https://github.com/sarthakraha
-- LinkedIn: [Add your LinkedIn URL]
-- LeetCode: [Add your LeetCode profile URL]
+- LinkedIn: https://www.linkedin.com/in/sarthakraha
+- LeetCode: [https://www.linkedin.com/in/sarthakraha]
 
 ---
 
